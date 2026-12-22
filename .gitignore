@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Runtime artifacts (created by `agent-opt init` / `optimize`)
+experiments/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
